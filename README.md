@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/xlri-jamshedpur-resume-template?ref=github)
 
-![XLRI Jamshedpur Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25756-93fb-74fc-8752-008c38cc945e/1796765834636.webp)
+![XLRI Jamshedpur Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25756-93fb-74fc-8752-008c38cc945e/1796765834636.webp)
 
 [Download the sample PDF](xlri-jamshedpur-resume-template.pdf)
 
